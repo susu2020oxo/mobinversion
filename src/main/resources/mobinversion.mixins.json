@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.mobinversion.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CreeperEntityMixin",
+    "EnderDragonEntityMixin",
+    "MobEntityAccessor",
+    "MobEntityMixin",
+    "WardenEntityMixin",
+    "WitherEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

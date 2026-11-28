@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "mobinversion",
+  "version": "${version}",
+  "name": "Mob Strength Inversion",
+  "description": "Inverts the strength, size, health, and abilities of all Minecraft mobs.",
+  "authors": ["CustomMod"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.mobinversion.MobInversionMod"]
+  },
+  "mixins": ["mobinversion.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
